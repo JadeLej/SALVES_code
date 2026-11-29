@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+active_learning_imagenet/results/
+al_results/
+hsi_results/
+hsi_data/
+fs_results/
+omars_results/
+imagenet_features*/
+imagenet_thumbs32/
+*.out
+*.err
